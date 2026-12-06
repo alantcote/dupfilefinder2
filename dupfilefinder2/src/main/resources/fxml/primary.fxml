@@ -111,17 +111,17 @@
             <Label fx:id="pipelineState" text="Unknown" GridPane.columnIndex="1" GridPane.rowIndex="2" />
             <Label alignment="CENTER_RIGHT" contentDisplay="RIGHT" text="Subtree Search Phase State:" GridPane.halignment="RIGHT" GridPane.rowIndex="15" />
             <Label fx:id="sspState" text="Unknown" GridPane.columnIndex="1" GridPane.rowIndex="15" />
-            <Label fx:id="pipelineName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER">
+            <Label fx:id="pipelineName" text="Progress" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
             </Label>
-            <Label fx:id="sspName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="8">
+            <Label fx:id="sspName" text="Subtree Search Phase" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="8">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
             </Label>
-            <Label fx:id="pipelineInputQueueName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="4">
+            <Label fx:id="pipelineInputQueueName" text="Pipelime Input Queue" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="4">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -131,7 +131,7 @@
             <Label fx:id="pipelineInputTakeCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
             <Label text="Take Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="6" />
             <Label fx:id="pipelineOutputPutCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="47" />
-            <Label fx:id="pipelineOutputQueueName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="46">
+            <Label fx:id="pipelineOutputQueueName" text="Pipeline Output Queue" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="46">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -139,7 +139,7 @@
             <Label text="Put Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="47" />
             <Label text="Take Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="48" />
             <Label fx:id="pipelineOutputTakeCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="48" />
-            <Label fx:id="ss2gbsQueueName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="17">
+            <Label fx:id="ss2gbsQueueName" text="Subtree Search to Size Sort Queue" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="17">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -148,7 +148,7 @@
             <Label fx:id="ss2gbsPutCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="18" />
             <Label text="Take Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="19" />
             <Label fx:id="ss2gbsTakeCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="19" />
-            <Label fx:id="gbsName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="21">
+            <Label fx:id="gbsName" text="Size Sort Phase" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="21">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -165,7 +165,7 @@
             <Label fx:id="gbsUniqueCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="24" />
             <Label text="Put Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="29" />
             <Label text="Take Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="30" />
-            <Label fx:id="gbs2gbcQueueName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="28">
+            <Label fx:id="gbs2gbcQueueName" text="Size Sort to File Compare Queue" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="28">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -174,7 +174,7 @@
             <Label fx:id="gbs2gbcTakeCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="30" />
             <Label text="Unique Files Identified Count:" GridPane.halignment="RIGHT" GridPane.rowIndex="35" />
             <Label text="Group By Content Phase State:" GridPane.halignment="RIGHT" GridPane.rowIndex="36" />
-            <Label fx:id="gbcName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="32">
+            <Label fx:id="gbcName" text="File Compare Phase" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="32">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -196,7 +196,7 @@
             <Label text="Elapsed Time:" GridPane.halignment="RIGHT" GridPane.rowIndex="1" />
             <Label fx:id="elapsedTime" text="0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
             <Separator prefWidth="200.0" GridPane.columnSpan="2147483647" GridPane.rowIndex="37" />
-            <Label fx:id="gbc2msiQueueName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="38">
+            <Label fx:id="gbc2msiQueueName" text="File Compare to Subtree Match Queue" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="38">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -206,7 +206,7 @@
             <Label fx:id="gbc2msiPutCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="39" />
             <Label fx:id="gbc2msiTakeCount" text="0" GridPane.columnIndex="1" GridPane.rowIndex="40" />
             <Separator prefWidth="200.0" GridPane.columnSpan="2147483647" GridPane.rowIndex="41" />
-            <Label fx:id="msiName" text="Unknown" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="42">
+            <Label fx:id="msiName" text="Subtree Match Phase" GridPane.columnSpan="2147483647" GridPane.halignment="CENTER" GridPane.rowIndex="42">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>

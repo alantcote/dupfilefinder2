@@ -6,6 +6,7 @@ import javafx.beans.property.ReadOnlyObjectProperty;
 import javafx.beans.property.SimpleIntegerProperty;
 import javafx.beans.property.SimpleLongProperty;
 import javafx.beans.property.SimpleStringProperty;
+import javafx.concurrent.Worker;
 
 /**
  * A pipeline. The input to the pipeline is a collection of file and/or
@@ -91,7 +92,7 @@ public class Pipeline extends Phase {
 	 * 
 	 * @return the property.
 	 */
-	public ReadOnlyObjectProperty<State> gbcStateProperty() {
+	public ReadOnlyObjectProperty<Worker.State> gbcStateProperty() {
 		return groupByContentPhase.stateProperty();
 	}
 
@@ -100,7 +101,7 @@ public class Pipeline extends Phase {
 	 * 
 	 * @return the property.
 	 */
-	public ReadOnlyObjectProperty<State> gbsStateProperty() {
+	public ReadOnlyObjectProperty<Worker.State> gbsStateProperty() {
 		return groupBySizePhase.stateProperty();
 	}
 
@@ -320,14 +321,14 @@ public class Pipeline extends Phase {
 		return subtreeSearchPhase.getUnreadableCount();
 	}
 
-	public ReadOnlyObjectProperty<State> msiStateProperty() {
+	public ReadOnlyObjectProperty<Worker.State> msiStateProperty() {
 		return matchingSubtreeIdentificationPhase.stateProperty();
 	}
 
 	/**
 	 * @return the property.
 	 */
-	public ReadOnlyObjectProperty<State> sspStateProperty() {
+	public ReadOnlyObjectProperty<Worker.State> sspStateProperty() {
 		return subtreeSearchPhase.stateProperty();
 	}
 

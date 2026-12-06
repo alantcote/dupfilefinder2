@@ -31,11 +31,12 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<timestamp>${maven.build.timestamp}</timestamp>
 		<maven.build.timestamp.format>MM-dd-yyyy HH:mm</maven.build.timestamp.format>
-		<java.version>17</java.version>
+		<java.version>25</java.version>
 		<javafx.main.class>io.github.alantcote.dupfilefinder2.DupFileFinder2</javafx.main.class>
 		<main.class>${javafx.main.class}</main.class>
 		<!-- <javafx.classifier>win</javafx.classifier> -->
-		<openjfx.version>19-ea+2</openjfx.version>
+		<!-- <openjfx.version>19-ea+2</openjfx.version> -->
+		<openjfx.version>25.0.5.1</openjfx.version>
 	</properties>
 
 	<distributionManagement>
