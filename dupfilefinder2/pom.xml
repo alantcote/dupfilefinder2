@@ -35,7 +35,8 @@
 		<javafx.main.class>io.github.alantcote.dupfilefinder2.DupFileFinder2</javafx.main.class>
 		<main.class>${javafx.main.class}</main.class>
 		<javafx.classifier>win</javafx.classifier> 
-		<openjfx.version>25.0.5.1</openjfx.version>
+<!--		<openjfx.version>25.0.5.1</openjfx.version>-->
+		<openjfx.version>27.0.1.1</openjfx.version>
 	</properties>
 
 	<distributionManagement>
